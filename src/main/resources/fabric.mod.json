@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "minime",
+  "version": "1.1.0",
+  "name": "Mini Me",
+  "environment": "client",
+  "entrypoints": { "client": ["com.minime.MiniMe"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
